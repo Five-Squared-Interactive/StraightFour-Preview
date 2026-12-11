@@ -1,0 +1,2 @@
+async function e(e){let t=e._device;if(t?.queue){await t.queue.onSubmittedWorkDone();return}let n=e._gl;n?.readPixels(0,0,1,1,n.RGBA,n.UNSIGNED_BYTE,new Uint8Array(4))}async function t(t,n,r){let i=Math.max(1,Math.floor(r)),a=()=>{t.beginFrame(),n.render(),t.endFrame()};a(),await e(t);let o=performance.now();for(let e=0;e<i;e++)a();return await e(t),{msPerFrame:(performance.now()-o)/i,renderer:t.getGlInfo?.()?.renderer??t.description??`unknown`}}export{t as timeFrames};
+//# sourceMappingURL=timeFrames-Dzd4cZPC.js.map

@@ -1,0 +1,2 @@
+var e=.02,t=Math.LN2/1e4,n=Math.LN2;function r(e,t,n){let r=e.map((e,n)=>({i:n,d:(e.x-t.x)**2+(e.y-t.y)**2+(e.z-t.z)**2}));return r.sort((e,t)=>e.d-t.d),r.slice(0,Math.max(0,n)).map(e=>e.i)}export{r as i,t as n,n as r,e as t};
+//# sourceMappingURL=fogMaths-C4jAUITW.js.map

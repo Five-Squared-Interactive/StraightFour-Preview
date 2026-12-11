@@ -1,0 +1,35 @@
+{
+  "flavor": "browser",
+  "forkRevision": "e2c368e-dirty",
+  "blenderRevision": "6b031d3d41c392883e3c495aa72343e10d15b43d",
+  "emsdk": "6.0.1",
+  "wasmOpt": "none",
+  "files": {
+    "LICENSE": {
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    "blender.data.br": {
+      "bytes": 14631234,
+      "sha256": "f39c756f79e5cbbc20a03a18b62bb4c39ef26ed5f5345cc7bbdce0706d953adc"
+    },
+    "blender.js": {
+      "bytes": 1864959,
+      "sha256": "04f04aa8546046f97b1da67692fd910208c5ce433afe31c5e3f7e4c0ac2eb731"
+    },
+    "blender.wasm.br": {
+      "bytes": 19159346,
+      "sha256": "e948b7862f8b2d71671284c868d4ed277c09688b8edafce05a9b8c1ee49fea4e"
+    }
+  },
+  "raw": {
+    "blender.data": {
+      "bytes": 81517643,
+      "sha256": "6a7dc0d62ce46302b6f3d97b24d872fb7cbbc97f1df3774767a4fa6a16611c42"
+    },
+    "blender.wasm": {
+      "bytes": 114286220,
+      "sha256": "91e43007915b04fd520b1d0e093746301604e819be2149a7a4284b2adc06b5f3"
+    }
+  }
+}

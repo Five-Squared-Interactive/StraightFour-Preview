@@ -1,0 +1,2 @@
+var e=1<<20,t={low:{threshold:4,limit:96*e},medium:{threshold:2,limit:192*e},high:{threshold:2,limit:384*e},ultra:{threshold:1,limit:768*e}};function n(e){return t[e]}var r=[.25,16];function i(e){if(e==null)return;let t=e.trim();if(t===``||t===`auto`)return;let n=Number(t);return Number.isFinite(n)&&n>=r[0]&&n<=r[1]?n:void 0}export{r as DETAIL_ERROR_RANGE,i as askedDetailError,n as pagedSettings};
+//# sourceMappingURL=settings-Bb3cXJSi.js.map

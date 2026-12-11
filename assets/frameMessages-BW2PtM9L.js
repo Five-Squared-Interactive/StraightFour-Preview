@@ -1,0 +1,2 @@
+import{n as e}from"./rolldown-runtime-hePW80VL.js";var t=e({FRAME_MESSAGE_TAG:()=>n,FRAME_MESSAGE_VERSION:()=>1,MAX_ADDRESS_LENGTH:()=>r,MAX_PLACE_LENGTH:()=>512,MAX_TITLE_LENGTH:()=>200,frameMessage:()=>o,isPlace:()=>a}),n=`worldFrame`,r=4096,i=/^[A-Za-z0-9=&.,%_~+-]+$/,a=e=>typeof e==`string`&&e.length<=512&&i.test(e);function o(e){let t=e.type===`title`?{...e,title:e.title.slice(0,200)}:e;return{[n]:1,...t}}export{a as i,o as n,t as r,r as t};
+//# sourceMappingURL=frameMessages-BW2PtM9L.js.map
