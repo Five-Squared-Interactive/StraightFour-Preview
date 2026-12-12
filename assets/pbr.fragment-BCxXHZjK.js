@@ -1,0 +1,1 @@
+import{w as e}from"./gltfChunk-DlFTaXNA.js";export{e as pbrPixelShader};
