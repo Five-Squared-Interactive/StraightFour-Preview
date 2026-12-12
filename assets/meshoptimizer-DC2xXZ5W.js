@@ -1,0 +1,1 @@
+import{c as e}from"./importMode-CIalxmxW.js";export{e as MeshoptDecoder};
