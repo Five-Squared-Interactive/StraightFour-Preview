@@ -1,0 +1,2 @@
+function e(e){return e.floatingOriginOffset}function t(e,t,n){let r=e.m,i=t.x*r[0]+t.y*r[4]+t.z*r[8]+r[12],a=t.x*r[1]+t.y*r[5]+t.z*r[9]+r[13],o=t.x*r[2]+t.y*r[6]+t.z*r[10]+r[14],s=t.x*r[3]+t.y*r[7]+t.z*r[11]+r[15];return n!==e&&n.copyFrom(e),n.setRowFromFloats(3,i,a,o,s),n}function n(t,n,r){t.onBindObservable.add(i=>{let a=t.getEffect();a&&r(a,e(n),i)})}export{e as n,t as r,n as t};
+//# sourceMappingURL=drawOrigin-VP1vzPH2.js.map
