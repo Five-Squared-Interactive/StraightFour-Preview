@@ -1,2 +1,0 @@
-import{s as e,t}from"./flowGraphBlock-DrtMf_Gq.js";import"./gltfChunk-CYos0_ZC.js";var n=class extends t{constructor(t){super(t);let n=t.glTF,r=n?.animations?.map(e=>e._babylonAnimationGroup)||[];this.animationGroups=this.registerDataOutput(`animationGroups`,e,r);let i=n?.nodes?.map(e=>e._babylonTransformNode)||[];this.nodes=this.registerDataOutput(`nodes`,e,i)}getClassName(){return`FlowGraphGLTFDataProvider`}};export{n as FlowGraphGLTFDataProvider};
-//# sourceMappingURL=flowGraphGLTFDataProvider-Ccl_OUas.js.map
