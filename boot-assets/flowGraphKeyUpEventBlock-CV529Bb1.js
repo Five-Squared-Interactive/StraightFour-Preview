@@ -1,0 +1,2 @@
+import{n as e}from"./typeStore-Cu_sj2zM.js";import{t}from"./flowGraphKeyboardEventBlock-C9VxhZCz.js";var n=class extends t{constructor(e){super(e),this.type=`KeyUp`}getClassName(){return`FlowGraphKeyUpEventBlock`}};e(`FlowGraphKeyUpEventBlock`,n);export{n as FlowGraphKeyUpEventBlock};
+//# sourceMappingURL=flowGraphKeyUpEventBlock-CV529Bb1.js.map
