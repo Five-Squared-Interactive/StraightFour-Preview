@@ -169,6 +169,16 @@
   overflow-x: hidden;
   overflow-y: auto;
 }
+/* A world's question for the visitor is asked at the bottom centre on the
+   client's own page. Here that is under the outer page's bar, and above the
+   bar is its cue to click the world: the question sits above both. It stops
+   short of the outer page's message at the top centre, scrolling inside if
+   it is long, and is never so short that a row's buttons cannot be reached. */
+[data-webverse-consent] {
+  bottom: 164px !important;
+  max-height: max(130px, calc(100dvh - 326px)) !important;
+  overflow-y: auto;
+}
 /* With a mouse on a window wide enough, the settings are set two to a row,
    a name beside each control. One to a row, as the client has them, they
    are taller than a laptop's window and scrolled. The lines that are not a
@@ -231,6 +241,11 @@
   [data-webverse-import] {
     bottom: 12px !important;
     max-height: calc(100dvh - 136px);
+  }
+  /* The cue may take two lines here, and the outer page's message is under its bar. */
+  [data-webverse-consent] {
+    bottom: 184px !important;
+    max-height: max(130px, calc(100dvh - 408px)) !important;
   }
   /* The Build panel, centred, starts below the bar and ends as far above the bottom. */
   [data-build-panel] {
@@ -346,7 +361,7 @@
         cursor: pointer;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-Crngnwrk.js"></script>
+    <script type="module" crossorigin src="./assets/index-BmgNflR_.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
     <link rel="modulepreload" crossorigin href="./assets/performanceConfigurator-UtxC_Odd.js">
     <link rel="modulepreload" crossorigin href="./assets/observable.pure-BmPG9gPP.js">
@@ -416,7 +431,7 @@
     <link rel="modulepreload" crossorigin href="./assets/effectRenderer.pure-9NGiUN4P.js">
     <link rel="modulepreload" crossorigin href="./assets/postProcess.pure-BL5YG0qf.js">
     <link rel="modulepreload" crossorigin href="./assets/abstractEngine.texture.pure-NuknKzFQ.js">
-    <link rel="modulepreload" crossorigin href="./assets/textureLoaderManager-DBiRavIB.js">
+    <link rel="modulepreload" crossorigin href="./assets/textureLoaderManager-Xt0C7uwY.js">
     <link rel="modulepreload" crossorigin href="./assets/light-DI5LwwnI.js">
   </head>
   <body>
