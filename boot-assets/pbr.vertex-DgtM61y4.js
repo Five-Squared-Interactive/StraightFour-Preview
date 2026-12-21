@@ -1,0 +1,1 @@
+import{R as e}from"./gltfChunk-CYQyKpXZ.js";export{e as pbrVertexShader};

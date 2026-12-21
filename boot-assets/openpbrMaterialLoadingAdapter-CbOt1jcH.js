@@ -1,1 +1,0 @@
-import{g as e}from"./gltfChunk-D-HOd8yk.js";export{e as OpenPBRMaterialLoadingAdapter};
