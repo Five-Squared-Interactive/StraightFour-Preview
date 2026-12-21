@@ -1,1 +1,0 @@
-import{S as e,_ as t,b as n,v as r,x as i,y as a}from"./gltfChunk-CDUv5q7C.js";export{t as AnimationPropertyInfo,r as TransformNodeAnimationPropertyInfo,a as WeightAnimationPropertyInfo,n as getQuaternion,i as getVector3,e as getWeights};
