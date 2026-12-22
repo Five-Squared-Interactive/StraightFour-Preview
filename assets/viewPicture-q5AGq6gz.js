@@ -1,0 +1,2 @@
+import{n as e}from"./worldPicture-DERyzvRs.js";var t=2097152,n=.85;async function r(r){let i=await e(r,`image/jpeg`,n);return i===null||i.size===0||i.size>t?null:new Uint8Array(await i.arrayBuffer())}export{r as viewPicture};
+//# sourceMappingURL=viewPicture-q5AGq6gz.js.map
