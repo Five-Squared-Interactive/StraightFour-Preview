@@ -1,1 +1,0 @@
-import{c as e}from"./importMode-COoLS4ds.js";export{e as MeshoptDecoder};
