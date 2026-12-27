@@ -1,0 +1,57 @@
+{
+  "about": [
+    "Files Babylon 9.22.2 fetches from its own servers, kept here so the build serves them itself. Laid out as Babylon's servers lay them out. Only a file whose licence was read is kept.",
+    "Each entry: where the file was downloaded from, its size and SHA-256, the project it belongs to, its licence, and the licence texts in tooling/licenses/ that go into THIRD-PARTY-NOTICES.txt.",
+    "A unit test and the build check compare every file with its entry. To take a new copy, download it from `source`, read what changed, and update the entry."
+  ],
+  "files": [
+    {
+      "path": "blue_noise/blue_noise_rgb.png",
+      "source": "https://assets.babylonjs.com/core/blue_noise/blue_noise_rgb.png",
+      "bytes": 225405,
+      "sha256": "6e7fb90617c873d84a1c7c0a1271eb972f70fb7da6979764de12de613076c1f4",
+      "project": "Blue noise textures by Christoph Peters, from the Babylon.js Assets repository",
+      "licence": "CC0-1.0",
+      "licenceTexts": [
+        "blue-noise-CC0.md"
+      ],
+      "note": "Licence read from core/blue_noise/LICENSE.md of github.com/BabylonJS/Assets, whose copy of the file is byte for byte this one."
+    },
+    {
+      "path": "areaLights/areaLightsLTC.bin",
+      "source": "https://assets.babylonjs.com/core/areaLights/areaLightsLTC.bin",
+      "bytes": 65536,
+      "sha256": "44d531d71dc6aa7b0192a1d9f8270c3b0f1e74ea0c95df1bdd587ec37db70891",
+      "project": "Babylon.js Assets",
+      "licence": "CC-BY-4.0",
+      "licenceTexts": [
+        "CC-BY-4.0.txt"
+      ],
+      "note": "Licence read from the LICENSE of github.com/BabylonJS/Assets, which covers a folder that names no licence of its own; its copy of the file is byte for byte this one. Copyright the Babylon.js authors."
+    },
+    {
+      "path": "basisTranscoder/1/basis_transcoder.js",
+      "source": "https://cdn.babylonjs.com/basisTranscoder/1/basis_transcoder.js",
+      "bytes": 67103,
+      "sha256": "30791c2973a4d95efb72c1d59151f96b5e113e101b72bf55303df5dd3166cd76",
+      "project": "Basis Universal by Binomial LLC, as built by Babylon.js",
+      "licence": "Apache-2.0",
+      "licenceTexts": [
+        "basis_universal-Apache-2.0.txt"
+      ],
+      "note": "Licence read from the LICENSE of github.com/BinomialLLC/basis_universal. The file itself carries no licence line."
+    },
+    {
+      "path": "basisTranscoder/1/basis_transcoder.wasm",
+      "source": "https://cdn.babylonjs.com/basisTranscoder/1/basis_transcoder.wasm",
+      "bytes": 472914,
+      "sha256": "57edc886080bbcda30a399c9d56efed5813335c8ac968a6f9bb080826c1d099c",
+      "project": "Basis Universal by Binomial LLC, as built by Babylon.js",
+      "licence": "Apache-2.0",
+      "licenceTexts": [
+        "basis_universal-Apache-2.0.txt"
+      ],
+      "note": "Licence read from the LICENSE of github.com/BinomialLLC/basis_universal. The file itself carries no licence line."
+    }
+  ]
+}

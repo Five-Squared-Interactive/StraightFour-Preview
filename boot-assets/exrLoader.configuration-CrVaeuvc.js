@@ -1,0 +1,2 @@
+var e;(function(e){e[e.Float=0]=`Float`,e[e.HalfFloat=1]=`HalfFloat`})(e||={});var t=class{};t.DefaultOutputType=e.HalfFloat,t.FFLATEUrl=`https://unpkg.com/fflate@0.8.2`;export{t as n,e as t};
+//# sourceMappingURL=exrLoader.configuration-CrVaeuvc.js.map
