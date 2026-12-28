@@ -2349,3 +2349,17 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
+------------------------------------------------------------------------------
+Ready-made avatars (the models in avatars/ other than default.glb)
+License: CC0-1.0
+
+Made from parts their authors gave to the public domain (CC0 1.0 Universal). No attribution is required; they are credited here all the same.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+- MPFB (MakeHuman for Blender) base mesh, targets, rig and weights by The MakeHuman team (https://github.com/makehumancommunity/mpfb2)
+- Universal Animation Library (Standard) by Quaternius (https://quaternius.itch.io/universal-animation-library)
+- MakeHuman system assets by The MakeHuman team (https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html)
+- Messy bun (umongus_messy_bun) by Umongus, adapted (https://files.makehumancommunity.org/sites/default/files/assets.json)
+- Tunic dress (wdg_mycenaean_tunic) by WDG, adapted (http://www.makehumancommunity.org/node/1763)
+- Ballet flats (toigo_ballet_flats) by MargaretToigo, adapted (http://www.makehumancommunity.org/node/1734)
+

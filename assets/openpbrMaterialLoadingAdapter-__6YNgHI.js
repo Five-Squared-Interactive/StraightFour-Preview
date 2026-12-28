@@ -1,0 +1,1 @@
+import{g as e}from"./gltfChunk-DAiNN4DS.js";export{e as OpenPBRMaterialLoadingAdapter};
