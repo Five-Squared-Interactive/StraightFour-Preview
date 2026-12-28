@@ -1,1 +1,0 @@
-import{w as e}from"./gltfChunk-CQLO_O5m.js";export{e as pbrPixelShader};
