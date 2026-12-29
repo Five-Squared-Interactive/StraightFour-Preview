@@ -1,0 +1,1 @@
+import{w as e}from"./gltfChunk-DVj1MMtk.js";export{e as pbrPixelShader};
