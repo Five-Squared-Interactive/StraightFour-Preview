@@ -1,1 +1,0 @@
-import{h as e}from"./gltfChunk-Ccb8ba_M.js";export{e as PBRMaterialLoadingAdapter};
