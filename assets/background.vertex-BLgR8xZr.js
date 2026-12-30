@@ -1,0 +1,1 @@
+import{n as e}from"./photoDomeChunk-DDvtq-sn.js";export{e as backgroundVertexShader};

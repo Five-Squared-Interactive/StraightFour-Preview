@@ -1,0 +1,1 @@
+import{g as e}from"./gltfChunk-Bap4SNTY.js";export{e as OpenPBRMaterialLoadingAdapter};

@@ -1,1 +1,0 @@
-import{w as e}from"./gltfChunk-Bw_s-PvS.js";export{e as pbrPixelShader};
