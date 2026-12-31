@@ -1,0 +1,1 @@
+import{g as e}from"./gltfChunk-BgP_mAy6.js";export{e as OpenPBRMaterialLoadingAdapter};
