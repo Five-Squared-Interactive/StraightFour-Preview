@@ -1,1 +1,0 @@
-import{n as e}from"./photoDomeChunk-BRYB4UPZ.js";export{e as backgroundVertexShader};
