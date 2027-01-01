@@ -1,0 +1,1 @@
+import{c as e}from"./importMode-BeBCrrhX.js";export{e as MeshoptDecoder};
