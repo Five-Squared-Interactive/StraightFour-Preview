@@ -1,6 +1,0 @@
-import{It as e}from"../webverse-boot.js";import"./materialPluginBase-BwNuyS4t.js";import{t}from"./shaderLanguage-CsgORKnQ.js";import{n}from"./attach-B0V1Gdfi.js";var r=`PagedSurface`,i={vertexDefinitions:`attribute vec2 ${n};\nvarying vec2 vPagedSurface;\n`,vertexEnd:`vPagedSurface = ${n};\n`,fragmentDefinitions:`varying vec2 vPagedSurface;
-`,fragmentSurface:`metallicRoughness = vPagedSurface;
-`},a={vertexDefinitions:`attribute ${n}: vec2f;\nvarying vPagedSurface: vec2f;\n`,vertexEnd:`vertexOutputs.vPagedSurface = vertexInputs.${n};\n`,fragmentDefinitions:`varying vPagedSurface: vec2f;
-`,fragmentSurface:`metallicRoughness = fragmentInputs.vPagedSurface;
-`},o=class extends e{constructor(e){super(e,r,345,{PAGEDSURFACE:!1},!0,!0)}getClassName(){return`PagedSurfacePlugin`}isCompatible(e){return e===t.GLSL||e===t.WGSL}prepareDefines(e){e.PAGEDSURFACE=!0}getAttributes(e,t,r){e.push(n)}getCustomCode(e,n=t.GLSL){let r=n===t.WGSL?a:i,o=e=>`#ifdef PAGEDSURFACE\n${e}#endif\n`;return e===`vertex`?{CUSTOM_VERTEX_DEFINITIONS:o(r.vertexDefinitions),CUSTOM_VERTEX_MAIN_END:o(r.vertexEnd)}:e===`fragment`?{CUSTOM_FRAGMENT_DEFINITIONS:o(r.fragmentDefinitions),CUSTOM_FRAGMENT_UPDATE_METALLICROUGHNESS:o(r.fragmentSurface)}:null}};function s(e){new o(e)}export{s as readSurfaceFromVertices};
-//# sourceMappingURL=togetherChunk-BZm0d1es.js.map
